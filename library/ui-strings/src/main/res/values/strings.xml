@@ -405,6 +405,7 @@
     <string name="action_decline">Decline</string>
     <string name="action_invite">Invite</string>
     <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
     <string name="action_save">Save</string>
     <string name="action_leave">Leave</string>
     <string name="action_send">Send</string>
@@ -1019,7 +1020,9 @@
     <string name="settings_privacy_policy">Privacy policy</string>
     <string name="settings_keep_media">Keep media</string>
     <string name="settings_clear_cache">Clear cache</string>
+    <string name="settings_clear_cache_dialog_message">Are you sure you want to clear the application cache?</string>
     <string name="settings_clear_media_cache">Clear media cache</string>
+    <string name="settings_clear_media_cache_dialog_message">Are you sure you want to delete saved images and other media files?</string>
 
     <string name="settings_user_settings">User settings</string>
     <string name="settings_notifications">Notifications</string>

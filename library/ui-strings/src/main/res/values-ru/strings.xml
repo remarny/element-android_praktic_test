@@ -382,6 +382,9 @@
     <string name="settings_copyright">Авторские права</string>
     <string name="settings_privacy_policy">Политика конфиденциальности</string>
     <string name="settings_clear_cache">Очистить весь кэш</string>
+    <string name="settings_clear_cache_dialog_message">Вы уверены, что хотите очистить кэш приложения?</string>
+    <string name="settings_clear_media_cache_dialog_message">Вы уверены, что хотите удалить сохранённые изображения и другие медиафайлы?</string>
+    <string name="action_clear">Очистить</string>
     <string name="settings_user_settings">Параметры пользователя</string>
     <string name="settings_notifications">Уведомления</string>
     <string name="settings_ignored_users">Игнорируемые</string>

@@ -258,12 +258,15 @@ class VectorSettingsGeneralFragment :
              */
 
             it.onPreferenceClickListener = Preference.OnPreferenceClickListener {
-                com.google.android.material.dialog.MaterialAlertDialogBuilder(requireActivity()).setTitle("Очистить кэш").setMessage("Вы уверены, что хотите очистить кэш приложения?")
-                        .setNegativeButton("Отмена", null)
-                        .setPositiveButton("Очистить") { _, _ ->
+                MaterialAlertDialogBuilder(requireActivity())
+                        .setTitle(CommonStrings.settings_clear_cache)
+                        .setMessage(CommonStrings.settings_clear_cache_dialog_message)
+                        .setNegativeButton(CommonStrings.action_cancel, null)
+                        .setPositiveButton(CommonStrings.action_clear) { _, _ ->
                             displayLoadingView()
                             MainActivity.restartApp(activity = requireActivity(), args = MainActivityArgs(clearCache = true))
                         }.show()
+
                 true
             }
 
@@ -297,10 +300,11 @@ class VectorSettingsGeneralFragment :
                 val size = getCacheSize()
                 it.summary = TextUtils.formatFileSize(requireContext(), size)
                 it.onPreferenceClickListener = Preference.OnPreferenceClickListener {
-                    com.google.android.material.dialog.MaterialAlertDialogBuilder(requireContext()).setTitle("Очистить кэш медиа")
-                            .setMessage("Вы уверены, что хотите удалить сохраненные изображения и другие медиафайлы?")
-                            .setNegativeButton("Отмена", null)
-                            .setPositiveButton("Очистить") { _, _ ->
+                    MaterialAlertDialogBuilder(requireContext())
+                            .setTitle(CommonStrings.settings_clear_media_cache)
+                            .setMessage(CommonStrings.settings_clear_media_cache_dialog_message)
+                            .setNegativeButton(CommonStrings.action_cancel, null)
+                            .setPositiveButton(CommonStrings.action_clear) { _, _ ->
                                 lifecycleScope.launch(context = Dispatchers.Main) {
                                     displayLoadingView()
                                     Glide.get(requireContext()).clearMemory()
@@ -313,6 +317,7 @@ class VectorSettingsGeneralFragment :
                                     hideLoadingView()
                                 }
                             }.show()
+
                     true
                 }
             }
